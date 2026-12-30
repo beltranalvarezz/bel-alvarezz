@@ -3,6 +3,10 @@ const WHATSAPP = '34674605241';
 const $ = (s, d = document) => d.querySelector(s), $$ = (s, d = document) => [...d.querySelectorAll(s)];
 const quieto = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
+// contacto directo: WhatsApp con el mensaje empezado, y llamada
+$$('[data-wa]').forEach(a => a.href = `https://wa.me/${WHATSAPP}?text=${encodeURIComponent('Hola, Beltrán. He visto tus cortos y quiero saber el precio de uno.')}`);
+$$('[data-tel]').forEach(a => a.href = 'tel:+' + WHATSAPP);
+
 // barra
 const barra = $('.barra'); const mira = () => barra.classList.toggle('fija', scrollY > innerHeight * .7); addEventListener('scroll', mira, { passive: true }); mira();
 

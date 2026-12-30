@@ -109,6 +109,7 @@ summary{cursor:pointer;list-style:none}summary::-webkit-details-marker{display:n
 .dudas details p{padding:0 2rem 1.4rem 0;font-size:1.1875rem}
 /* contacto */
 .contacto{margin-top:-2.6vw;padding:calc(var(--aire) + 2.6vw) var(--lado) var(--aire);display:grid;grid-template-columns:5fr 7fr;gap:clamp(2rem,5vw,5rem);background:linear-gradient(rgb(12 10 11/.80),rgb(12 10 11/.90)),url(../media/img/quedada.webp) center/cover}
+.hablamos p{font-size:1.25rem;max-width:32ch;margin:1.6rem 0 1.5rem}.directo{display:flex;flex-wrap:wrap;gap:.8rem}.linea{background:rgb(244 239 230/.16);color:var(--hueso)}.linea:hover{background:var(--hueso);color:var(--tinta)}
 fieldset{border:0;padding:0;margin-bottom:1.8rem;display:flex;flex-wrap:wrap;gap:.6rem}legend,.campo label{font-weight:600;font-size:1.125rem;margin-bottom:.6rem;display:block}
 fieldset input{position:absolute;opacity:0}fieldset span{display:flex;align-items:center;min-height:3rem;padding:.4rem 1.2rem;clip-path:polygon(.6rem 0,100% 0,100% calc(100% - .6rem),calc(100% - .6rem) 100%,0 100%,0 .6rem);background:rgb(244 239 230/.16);cursor:pointer;font-weight:500}
 fieldset input:checked+span{background:var(--hueso);color:var(--tinta);font-weight:600}fieldset input:focus-visible+span{outline:3px solid var(--freno);outline-offset:-5px}
@@ -133,6 +134,6 @@ dialog{border:0;padding:0;background:#000;color:var(--hueso);width:min(96vw,calc
   .barra nav a:not(.boton){display:none}.marca img{width:8rem}
   .pausa{position:absolute;right:var(--lado);bottom:auto;top:5rem}.portada{padding-bottom:2.2rem}.portada .fondo{object-position:26% 50%}.portada h1{font-size:21.5vw}.cena-texto h2{font-size:14vw;white-space:nowrap}.metodo-texto h2 .tag{font-size:8.7vw}.portada h1 .tag{font-size:.69em;line-height:.98;max-width:7em}.horas h2 img{width:112%}
   .compara{margin:0 calc(var(--lado)*-1);clip-path:none}.et.a{left:1rem}.compara img{aspect-ratio:4/3}.metodo .pasos{grid-template-columns:1fr}footer p{margin:0}
-  .portada .boton,.contacto form .boton{width:100%}
+  .portada .boton,.contacto .boton{width:100%}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
