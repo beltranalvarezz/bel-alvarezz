@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://beltranalvarezz.github.io/bel-alvarezz/sitemap.xml
+Sitemap: https://beltranalvarezz.com/sitemap.xml
