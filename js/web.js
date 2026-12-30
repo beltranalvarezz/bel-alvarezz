@@ -11,9 +11,9 @@ $$('[data-tel]').forEach(a => a.href = 'tel:+' + WHATSAPP);
 const barra = $('.barra'); const mira = () => barra.classList.toggle('fija', scrollY > innerHeight * .7); addEventListener('scroll', mira, { passive: true }); mira();
 
 // vídeos de fondo: solo se mueven cuando se ven
-const portada = $('.portada video'), pausa = $('.pausa'); let parado = quieto;
+const portada = $('.portada video'), pausa = $('.pausa'); let parado = quieto || !!navigator.connection?.saveData;
 const pinta = () => { pausa.textContent = parado ? 'Reproducir vídeo' : 'Pausar vídeo'; pausa.setAttribute('aria-pressed', parado); };
-if (quieto) portada.pause(); pinta();
+if (parado) portada.pause(); pinta();
 pausa.onclick = () => { parado = !parado; parado ? portada.pause() : portada.play().catch(() => {}); pinta(); };
 const ojo = new IntersectionObserver(es => es.forEach(({ target: v, isIntersecting: si }) => { if (v === portada ? parado : quieto) return; si ? v.play().catch(() => {}) : v.pause(); }), { threshold: .15 });
 ojo.observe(portada); $$('[data-bucle]').forEach(v => ojo.observe(v));
@@ -41,7 +41,7 @@ caja.onpointermove = cual; caja.onpointerdown = cual; marca(H.indexOf(M));
 if (!quieto) { caja.style.setProperty('--sube', 0); new IntersectionObserver((e, o) => { if (e[0].isIntersecting) { caja.style.setProperty('--sube', 1); o.disconnect(); } }, { threshold: .3 }).observe(caja); }
 
 // lo que hay detrás
-const foto = $('#saber-img'); $$('.saber details').forEach(d => d.addEventListener('toggle', () => { if (!d.open) return; const n = `media/img/${d.dataset.img}.webp`; if (foto.src.endsWith(n)) return; const p = new Image(); p.onload = () => { foto.style.opacity = 0; setTimeout(() => { foto.src = n; foto.style.opacity = 1; }, quieto ? 0 : 160); }; p.src = n; }));
+const foto = $('#saber-img'); $$('.saber details').forEach(d => d.addEventListener('toggle', () => { if (!d.open) return; const n = `media/img/${d.dataset.img}.webp`; if (foto.src.endsWith(n)) return; const p = new Image(); p.onload = () => { foto.style.opacity = 0; setTimeout(() => { foto.src = n; foto.alt = d.dataset.alt; foto.style.opacity = 1; }, quieto ? 0 : 160); }; p.src = n; }));
 
 // contacto
 const F = $('#formulario'), PREG = { aprender: '¿Qué te gustaría saber hacer?', marca: '¿Qué vendes y qué te imaginas?', pack: '¿Qué quieres crear con el pack?' }, QUI = { aprender: 'Quiero aprender a hacer estos vídeos.', marca: 'Quiero un vídeo para mi marca.', pack: 'Quiero el pack.' }, inicio = Date.now();

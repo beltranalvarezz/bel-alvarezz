@@ -7,15 +7,17 @@
 <meta name="description" content="Cortos animados en 3D con personajes, coches y ciudad de noche. Encarga uno para tu marca, aprende a hacerlos conmigo o hazlos por tu cuenta.">
 <meta name="theme-color" content="#0c0a0b">
 <link rel="canonical" href="https://beltranalvarezz.com/">
-<meta property="og:type" content="website"><meta property="og:locale" content="es_ES">
+<meta property="og:type" content="website"><meta property="og:site_name" content="bel.alvarezz"><meta property="og:locale" content="es_ES">
 <meta property="og:title" content="bel.alvarezz · Cortos 3D para marcas">
 <meta property="og:description" content="Personajes, coches y ciudad de noche. De la primera idea al Full HD.">
 <meta property="og:url" content="https://beltranalvarezz.com/">
 <meta property="og:image" content="https://beltranalvarezz.com/media/img/compartir.jpg">
-<meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="media/img/icono.png" type="image/png"><link rel="apple-touch-icon" href="media/img/icono.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Fotograma de un corto 3D de bel.alvarezz">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://beltranalvarezz.com/media/img/compartir.jpg">
+<link rel="icon" href="favicon.ico" sizes="32x32"><link rel="icon" href="media/img/icono.png" type="image/png" sizes="180x180"><link rel="apple-touch-icon" href="media/img/icono.png">
 <link rel="preload" href="media/letras/bel-corte.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="media/letras/bel-tag.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="css/estilo.css">
+<link rel="preload" href="media/img/portada.webp" as="image" fetchpriority="high">
+<link rel="stylesheet" href="css/estilo.css?v=3">
 </head>
 <body>
 <a class="saltar" href="#contenido">Saltar al contenido</a>
@@ -28,7 +30,7 @@
 
 <main id="contenido">
 <section class="portada" id="arriba">
-  <video class="fondo" muted loop playsinline autoplay preload="metadata" poster="media/img/portada.webp" aria-hidden="true" tabindex="-1"><source src="media/video/portada.mp4" type="video/mp4"></video>
+  <video class="fondo" muted loop playsinline autoplay preload="metadata" poster="media/img/portada.webp" aria-hidden="true" tabindex="-1"><source src="media/video/portada-movil.mp4" type="video/mp4" media="(max-width: 40rem)"><source src="media/video/portada.mp4" type="video/mp4"></video>
   <div class="portada-texto">
     <h1><span>Tu marca,</span> <span class="tag">dentro de un corto en 3D</span></h1>
     <p>Soy Beltrán. Dirijo cortos animados con personajes, coches y ciudad de noche, de la primera idea al Full HD.</p>
@@ -116,14 +118,14 @@
   <h2 id="t-saber">Lo que hay detrás de cada plano</h2>
   <div class="saber-caja">
     <div class="saber-lista">
-      <details name="saber" open data-img="llamada"><summary>Personajes</summary><p>Van a 12 dibujos por segundo y los coches a 24. Así el personaje parece recortado a mano y el coche corre de verdad.</p></details>
-      <details name="saber" data-img="coche"><summary>Coches</summary><p>El peso se nota antes de la curva: el morro baja, la carrocería se inclina y luego derrapa. El humo sale de la rueda que patina.</p></details>
-      <details name="saber" data-img="calle"><summary>Luz de noche</summary><p>La ciudad la iluminan sus carteles. El suelo está mojado para que cada luz se vea dos veces.</p></details>
-      <details name="saber" data-img="layal-cruce"><summary>Cámara</summary><p>Los planos duran entre 1 y 3 segundos y casi siempre acaban en movimiento. El siguiente recoge ese movimiento.</p></details>
-      <details name="saber" data-img="layal-callejon"><summary>Sonido</summary><p>La sirena baja de tono cuando la policía se aleja. Se calcula con la velocidad del coche y su distancia a la cámara.</p></details>
-      <details name="saber" data-img="layal-final"><summary>Vender sin cortar la historia</summary><p>El producto aparece porque la historia lo necesita. El logo y el mensaje llegan al final, cuando ya te has quedado.</p></details>
+      <details name="saber" open data-img="llamada" data-alt="Pantalla partida: los dos amigos hablan por teléfono"><summary>Personajes</summary><p>Van a 12 dibujos por segundo y los coches a 24. Así el personaje parece recortado a mano y el coche corre de verdad.</p></details>
+      <details name="saber" data-img="coche" data-alt="Coche turquesa visto por detrás en un paso de cebra mojado"><summary>Coches</summary><p>El peso se nota antes de la curva: el morro baja, la carrocería se inclina y luego derrapa. El humo sale de la rueda que patina.</p></details>
+      <details name="saber" data-img="calle" data-alt="Calle de noche desde arriba, iluminada por carteles"><summary>Luz de noche</summary><p>La ciudad la iluminan sus carteles. El suelo está mojado para que cada luz se vea dos veces.</p></details>
+      <details name="saber" data-img="layal-cruce" data-alt="Cruce desde arriba con dos coches derrapando y una nube de humo"><summary>Cámara</summary><p>Los planos duran entre 1 y 3 segundos y casi siempre acaban en movimiento. El siguiente recoge ese movimiento.</p></details>
+      <details name="saber" data-img="layal-callejon" data-alt="Coche rosa en un callejón con un grafiti de LAYAL"><summary>Sonido</summary><p>La sirena baja de tono cuando la policía se aleja. Se calcula con la velocidad del coche y su distancia a la cámara.</p></details>
+      <details name="saber" data-img="layal-final" data-alt="Logo de LAYAL hecho de diamantes sobre un cielo negro"><summary>Vender sin cortar la historia</summary><p>El producto aparece porque la historia lo necesita. El logo y el mensaje llegan al final, cuando ya te has quedado.</p></details>
     </div>
-    <div class="saber-img"><img id="saber-img" src="media/img/llamada.webp" width="1600" height="900" loading="lazy" alt=""></div>
+    <div class="saber-img"><img id="saber-img" src="media/img/llamada.webp" width="1600" height="900" loading="lazy" alt="Pantalla partida: los dos amigos hablan por teléfono"></div>
   </div>
 </section>
 
@@ -160,17 +162,18 @@
     <div class="campo"><label for="idea" id="l-idea">¿Qué vendes y qué te imaginas?</label><textarea id="idea" name="idea" rows="4" maxlength="900" required></textarea><p class="error" id="e-idea"></p></div>
     <div class="trampa" aria-hidden="true"><label>No rellenes esto<input name="web" tabindex="-1" autocomplete="off"></label></div>
     <button class="boton claro" type="submit">Abrir WhatsApp con el mensaje</button>
-    <p class="nota">Se abre tu WhatsApp con el mensaje escrito y lo envías tú. Esta web no guarda nada. <a href="legal/privacidad.html">Privacidad</a></p>
+    <p class="nota">Se abre tu WhatsApp con el mensaje escrito y lo envías tú. Esta web no guarda lo que escribes. <a href="legal/privacidad.html">Privacidad</a></p>
     <p class="estado" role="status"></p>
   </form>
 </section>
 </main>
 
 <footer><img src="media/img/firma.webp" alt="bel.alvarezz" width="640" height="183" loading="lazy">
-<nav aria-label="Legal"><a href="legal/aviso-legal.html">Aviso legal</a><a href="legal/privacidad.html">Privacidad y cookies</a><a href="legal/condiciones.html">Condiciones</a></nav>
+<nav aria-label="Legal"><a href="legal/aviso-legal.html">Aviso legal</a><a href="legal/privacidad.html">Privacidad y cookies</a><a href="legal/condiciones.html">Términos y condiciones</a><button type="button" data-cookies>Ajustes de cookies</button></nav>
 <p>Música de los cortos: tuck9 (Pixabay).</p></footer>
 
 <dialog id="cine" aria-label="Reproductor"><button type="button" class="cerrar">Cerrar</button><video controls playsinline preload="none"></video></dialog>
-<script src="js/web.js" defer></script>
+<script src="js/web.js?v=3" defer></script>
+<script src="js/visitas.js?v=3" defer></script>
 </body>
 </html>

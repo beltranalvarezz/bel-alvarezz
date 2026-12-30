@@ -119,8 +119,12 @@ fieldset input:checked+span{background:var(--hueso);color:var(--tinta);font-weig
 footer{padding:3.5rem var(--lado);display:flex;flex-wrap:wrap;align-items:center;gap:1.5rem 3rem;color:var(--gris);font-size:1rem}footer img{width:11rem}footer nav{display:flex;flex-wrap:wrap;gap:.4rem 1.6rem}footer nav a{padding:.5rem 0}footer p{margin-left:auto}
 dialog{border:0;padding:0;background:#000;color:var(--hueso);width:min(96vw,calc(88svh*16/9));max-width:none;margin:auto}dialog::backdrop{background:rgb(5 4 4/.93)}dialog video{width:100%;aspect-ratio:16/9}
 .cerrar{position:fixed;top:1rem;right:var(--lado);background:var(--hueso);color:var(--tinta);border:0;font:400 1.15rem var(--corte);text-transform:uppercase;min-height:2.75rem;padding:0 1.1rem;cursor:pointer;z-index:2}
+footer button{background:none;border:0;padding:.5rem 0;color:inherit;font:inherit;text-decoration:underline;text-underline-offset:.2em;cursor:pointer}
+/* aviso de cookies */
+.aviso{position:fixed;left:1rem;bottom:1rem;z-index:15;width:min(27rem,calc(100vw - 2rem));background:var(--asfalto);color:var(--hueso);padding:1.1rem 1.2rem 1.2rem;box-shadow:0 1rem 3rem rgb(0 0 0/.6),0 0 0 1px rgb(244 239 230/.18)}
+.aviso p{font-size:1rem;line-height:1.45}.aviso div{display:grid;grid-template-columns:1fr 1fr;gap:.7rem;margin-top:.9rem}.aviso .boton{min-height:2.75rem;padding:.4rem .8rem;font-size:1.1rem}
 /* páginas legales */
-.hojita{max-width:46rem;margin:0 auto;padding:9rem 1.25rem 5rem}.hojita h1{font-size:clamp(2.8rem,8vw,5rem);margin-bottom:2rem}.hojita h2{font-size:1.9rem;margin:2.2rem 0 .7rem}.hojita p{margin-bottom:.9rem}.hojita mark{background:var(--freno);color:#160604;padding:0 .3em}
+body:has(.hojita) .barra{background:var(--noche)}.hojita{max-width:46rem;margin:0 auto;padding:9rem 1.25rem 5rem}.hojita h1{font-size:clamp(2.8rem,8vw,5rem);margin-bottom:2rem}.hojita h2{scroll-margin-top:6rem;font-size:1.9rem;margin:2.2rem 0 .7rem}.hojita p{margin-bottom:.9rem}.texto{background:none;border:0;padding:0;color:inherit;font:inherit;text-decoration:underline;cursor:pointer}.hojita mark{background:var(--freno);color:#160604;padding:0 .3em}
 @media (max-width:60rem){
   .corto,.metodo-texto,.horas-cifra,.dudas,.contacto{grid-template-columns:1fr;align-items:start}
   .corto-cine{margin-left:calc(var(--lado)*-1);order:-1}.corto{padding-top:0}
@@ -136,4 +140,5 @@ dialog{border:0;padding:0;background:#000;color:var(--hueso);width:min(96vw,calc
   .compara{margin:0 calc(var(--lado)*-1);clip-path:none}.et.a{left:1rem}.compara img{aspect-ratio:4/3}.metodo .pasos{grid-template-columns:1fr}footer p{margin:0}
   .portada .boton,.contacto .boton{width:100%}
 }
+@media (max-width:22.5rem){.fallos h2,.contacto h2{font-size:2.3rem}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
